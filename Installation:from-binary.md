@@ -7,3 +7,9 @@ curl -sSL https://raw.githubusercontent.com/soywod/himalaya/master/install.sh | 
 You can also download the [latest
 release](https://github.com/soywod/himalaya/releases) according to your
 operating system.
+
+<p align="center">
+  <a href="./Home">&lt;&lt; Home</a>
+  |
+  <a href="./Installation">Configuration &gt;&gt;</a>
+</p>

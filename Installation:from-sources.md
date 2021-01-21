@@ -12,3 +12,9 @@ git clone https://github.com/soywod/unfog.git
 cd unfog
 stack install
 ```
+
+<p align="center">
+  <a href="./Home">&lt;&lt; Home</a>
+  |
+  <a href="./Installation">Configuration &gt;&gt;</a>
+</p>

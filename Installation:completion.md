@@ -13,3 +13,9 @@ unfog --fish-completion-script `which unfog`
 ```
 
 *You will have to source manually those generated files.*
+
+<p align="center">
+  <a href="./Home">&lt;&lt; Home</a>
+  |
+  <a href="./Installation">Configuration &gt;&gt;</a>
+</p>
