@@ -11,5 +11,5 @@ operating system.
 <p align="center">
   <a href="./Home">&lt;&lt; Home</a>
   |
-  <a href="./Installation">Configuration &gt;&gt;</a>
+  <a href="./Configuration">Configuration &gt;&gt;</a>
 </p>
