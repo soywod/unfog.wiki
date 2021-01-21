@@ -3,7 +3,7 @@
 * [Installation](./Installation)
   * [From binary](./Installation:from-binary)
   * [From sources](./Installation:from-sources)
-  * [Completion](./Completion)
+  * [Completion](./Installation:completion)
 * [Configuration](./Configuration)
 * [Usage](./Usage)
   * [Add](./Usage:add)
