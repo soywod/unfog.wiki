@@ -15,12 +15,12 @@ The file should follow this format:
 
 ## Global properties
 
-- `store-path`: store file location (should be an absolute path, see https://github.com/soywod/unfog/issues/45)
+- `store-path`: store file location (absolute file path, and not directory. See https://github.com/soywod/unfog/issues/45 and https://github.com/soywod/unfog/issues/53)
 
 ## Example
 
 ```toml
-store-path = "/home/user/Dropbox"
+store-path = "/home/user/Dropbox/unfog"
 ```
 
 <p align="center">
